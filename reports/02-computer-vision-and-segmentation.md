@@ -153,7 +153,7 @@ A **multi-stage chained vision pipeline** built for the *Smart Lane Violation De
 ---
 
 ## 10. ResNet50 (Session 32)
-
+paper - https://arxiv.org/pdf/1512.03385
 ### Architecture
 - **50-Layer Deep Residual Network:** Organized into 4 stages using **Bottleneck Residual Blocks** (`1×1` Conv reduce → `3×3` Conv → `1×1` Conv expand).
 - **Identity Skip Connections (`F(x) + x`):** Adds the block input directly to its output, letting gradients flow cleanly backward through 50+ layers without vanishing.
