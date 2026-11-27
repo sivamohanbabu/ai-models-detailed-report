@@ -19,6 +19,7 @@ For each of the **20 model topics (16 specifically named architectures/algorithm
 | **3. Sequence, NLP & LLMs** | [reports/03-sequence-nlp-and-llms.md](./reports/03-sequence-nlp-and-llms.md) | LSTM, Transformers & Pretrained LLMs (Hugging Face & NVIDIA NIM) |
 | **4. Reinforcement Learning** | [reports/04-reinforcement-learning.md](./reports/04-reinforcement-learning.md) | Q-Learning, SARSA, Deep Q-Networks (DQN), Proximal Policy Optimization (PPO), Soft Actor-Critic (SAC) |
 | **5. Multimodal & Vision-Language Models** | [reports/05-multimodal-and-vlms.md](./reports/05-multimodal-and-vlms.md) | Multimodal Transformers / VLMs, Qwen3-VL |
+| **6. arXiv Research Papers Summary** | [reports/arxiv-papers-summary-report.md](./reports/arxiv-papers-summary-report.md) | All models with direct arXiv.org links & breakthroughs |
 
 ---
 
