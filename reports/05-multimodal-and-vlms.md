@@ -5,7 +5,7 @@ Covers multimodal transformer architectures and flagship VLM fine-tuning (`Qwen3
 ---
 
 ## 19. Vision-Language Models (VLMs) & Multimodal Transformers (Session 43)
-
+paper - https://arxiv.org/abs/2103.00020
 ### Architecture
 A **three-part bridge architecture** unifying visual perception and language reasoning:
 1. **Vision Encoder (e.g., ViT / SigLIP / CLIP-ViT):** Converts images or video frames into sequences of spatial patch embeddings.
@@ -29,7 +29,7 @@ A **three-part bridge architecture** unifying visual perception and language rea
 ---
 
 ## 20. Qwen3-VL (Session 44)
-
+paper - https://arxiv.org/abs/2502.13923
 ### Architecture
 Flagship Vision-Language Model family from Alibaba Cloud's Qwen team, upgrading standard VLMs with specialized spatial, temporal, and multi-scale innovations:
 - **Interleaved-MRoPE (Multimodal Rotary Position Embedding):** Allocates full-frequency positional encodings across **time, width, and height** axes simultaneously, stabilizing long-horizon video reasoning and multi-image spatial tracking.

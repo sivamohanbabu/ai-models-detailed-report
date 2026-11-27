@@ -5,7 +5,7 @@ Covers Convolutional Neural Networks, real-time and two-stage object detectors, 
 ---
 
 ## 4. Convolutional Neural Networks (CNNs) & Transfer Learning (Sessions 11–12)
-
+paper - https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf
 ### Architecture
 - **Core Operations:**
   - **Convolutional Layers (`Conv2d`):** Shared small kernels (`3×3`, `5×5`) slide across the image to detect local patterns (edges → textures → parts → objects) with translation equivariance.
@@ -31,7 +31,7 @@ Covers Convolutional Neural Networks, real-time and two-stage object detectors, 
 ---
 
 ## 5. YOLO (You Only Look Once) (Sessions 14, 17, 18)
-
+paper - https://arxiv.org/abs/1506.02640
 ### Architecture
 - **Single-Stage Unified Detector:** Predicts bounding boxes and class probabilities in **one forward pass** over the image grid (unlike two-stage region-proposal detectors).
 - **Modern YOLO Pipeline (Backbone → Neck → Head):**
@@ -57,7 +57,7 @@ Covers Convolutional Neural Networks, real-time and two-stage object detectors, 
 ---
 
 ## 6. Object Detection + Object Tracking + OCR Pipeline (Session 22)
-
+paper - https://arxiv.org/abs/1602.00763
 ### Architecture
 A **multi-stage chained vision pipeline** built for the *Smart Lane Violation Detection and Recognition System*:
 1. **Stage 1 — Object Detection (e.g., YOLO):** Locates vehicles, lanes, and license plates frame-by-frame.
@@ -80,7 +80,7 @@ A **multi-stage chained vision pipeline** built for the *Smart Lane Violation De
 ---
 
 ## 7. U-Net (Sessions 27, 33)
-
+paper - https://arxiv.org/abs/1505.04597
 ### Architecture
 - **Symmetric Encoder–Decoder with Skip Connections:**
   - **Contracting Path (Encoder):** Standard Conv + Pooling blocks capture *what* is in the image by progressively reducing spatial resolution and increasing channel depth.
@@ -106,7 +106,7 @@ A **multi-stage chained vision pipeline** built for the *Smart Lane Violation De
 ---
 
 ## 8. Vision Transformer (ViT) (Sessions 27, 31)
-
+paper - https://arxiv.org/abs/2010.11929
 ### Architecture
 - **Patch-Based Tokenization:** Splits an image `(H×W×C)` into fixed-size flattened patches (e.g., `16×16` pixels), linearly projects each patch into an embedding vector, and adds **positional embeddings** plus a `[CLS]` token.
 - **Transformer Encoder Stack:** Applies **Multi-Head Self-Attention (MHSA)** + LayerNorm + MLP blocks identically across all patch tokens—allowing any patch to attend directly to every other patch from Layer 1.
@@ -129,7 +129,7 @@ A **multi-stage chained vision pipeline** built for the *Smart Lane Violation De
 ---
 
 ## 9. DETR (DEtection TRansformer) (Session 32)
-
+paper - https://arxiv.org/abs/2005.12872
 ### Architecture
 - **CNN Backbone + Transformer Encoder–Decoder:**
   1. A CNN backbone (typically `ResNet50`) extracts compact spatial feature maps.
@@ -153,7 +153,8 @@ A **multi-stage chained vision pipeline** built for the *Smart Lane Violation De
 ---
 
 ## 10. ResNet50 (Session 32)
-paper - https://arxiv.org/pdf/1512.03385
+paper - https://arxiv.org/abs/1512.03385
+
 ### Architecture
 - **50-Layer Deep Residual Network:** Organized into 4 stages using **Bottleneck Residual Blocks** (`1×1` Conv reduce → `3×3` Conv → `1×1` Conv expand).
 - **Identity Skip Connections (`F(x) + x`):** Adds the block input directly to its output, letting gradients flow cleanly backward through 50+ layers without vanishing.
@@ -174,7 +175,7 @@ paper - https://arxiv.org/pdf/1512.03385
 ---
 
 ## 11. Faster R-CNN (Session 33)
-
+paper - https://arxiv.org/abs/1506.01497
 ### Architecture
 - **Two-Stage Region-Based Detector:**
   1. **Backbone + FPN:** Extracts multi-scale spatial feature maps (`ResNet50-FPN`).

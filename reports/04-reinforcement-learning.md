@@ -5,7 +5,7 @@ Covers tabular temporal-difference control (`Q-Learning`, `SARSA`), deep value-b
 ---
 
 ## 14. Q-Learning (Session 38)
-
+paper - https://link.springer.com/article/10.1007/BF00992698
 ### Architecture
 - **Model-Free, Off-Policy Value-Based RL:** Maintains a tabular action-value table `Q(s, a)` mapping every discrete `(state, action)` pair to expected cumulative discounted reward.
 - **Bellman Optimality Update Rule:**
@@ -27,7 +27,7 @@ Covers tabular temporal-difference control (`Q-Learning`, `SARSA`), deep value-b
 ---
 
 ## 15. SARSA (State–Action–Reward–State–Action) (Session 38)
-
+paper - https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=10.1.1.17.2539
 ### Architecture
 - **Model-Free, On-Policy Value-Based RL:** Updates `Q(s, a)` using the **actual next action `a'`** chosen by the agent's current policy (e.g., `ε-greedy`), rather than the greedy `max`:
   `Q(s, a) ← Q(s, a) + α [ r + γ · Q(s', a') - Q(s, a) ]`
@@ -47,7 +47,7 @@ Covers tabular temporal-difference control (`Q-Learning`, `SARSA`), deep value-b
 ---
 
 ## 16. Deep Q-Networks (DQN) (Session 38)
-
+paper - https://www.nature.com/articles/nature14236
 ### Architecture
 - **Neural Function Approximation:** Replaces the `Q(s, a)` table with a deep neural network `Q_θ(s, a)` (CNN for visual frames or MLP for state vectors) outputting Q-values for all discrete actions simultaneously.
 - **Two Crucial Stabilizers:**
@@ -70,7 +70,7 @@ Covers tabular temporal-difference control (`Q-Learning`, `SARSA`), deep value-b
 ---
 
 ## 17. Proximal Policy Optimization (PPO) (Session 39)
-
+paper - https://arxiv.org/abs/1707.06347
 ### Architecture
 - **On-Policy Actor–Critic Policy Gradient:**
   - **Actor (`π_θ(a|s)`):** Outputs action probabilities (discrete) or Gaussian mean/std (continuous).
@@ -95,7 +95,7 @@ Covers tabular temporal-difference control (`Q-Learning`, `SARSA`), deep value-b
 ---
 
 ## 18. Soft Actor-Critic (SAC) (Session 39)
-
+paper - https://arxiv.org/abs/1801.01290
 ### Architecture
 - **Off-Policy Maximum-Entropy Actor–Critic:** Maximizes **expected reward PLUS policy entropy**:
   `J(π) = Σ_t E [ r(s_t, a_t) + α · H(π(·|s_t)) ]`

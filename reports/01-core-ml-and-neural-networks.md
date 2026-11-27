@@ -5,7 +5,7 @@ Covers foundational supervised pipelines, dense deep learning classifiers, and c
 ---
 
 ## 1. scikit-learn ML Pipeline (Session 9)
-
+paper - https://jmlr.org/papers/v12/pedregosa11a.html
 ### Architecture
 - **Structure:** Sequential directed acyclic workflow (`Transformer(s) → Estimator`) implemented via `sklearn.pipeline.Pipeline` and `ColumnTransformer`.
 - **Flow:** Raw features pass through deterministic preprocessing steps (imputation, scaling, encoding, feature selection) fitted strictly on training folds, followed by a classical estimator (e.g., Logistic Regression, Random Forest, SVM, Gradient Boosting).
@@ -29,7 +29,7 @@ Covers foundational supervised pipelines, dense deep learning classifiers, and c
 ---
 
 ## 2. Dense Neural Network / Multi-Layer Perceptron (Session 10)
-
+paper - https://www.nature.com/articles/323533a0
 ### Architecture
 - **Structure:** Fully connected feedforward network (`Input Layer → [Linear (W·x + b) → Activation (ReLU/GELU)] × N → Output Head`).
 - **Components:**
@@ -55,7 +55,7 @@ Covers foundational supervised pipelines, dense deep learning classifiers, and c
 ---
 
 ## 3. Isolation Forest (Session 34)
-
+paper - https://ieeexplore.ieee.org/document/4781136
 ### Architecture
 - **Core Principle:** Anomalies are *few and different*, so they require fewer random splits to isolate than normal points.
 - **Structure:** Ensemble of **Isolation Trees (`iTrees`)**:

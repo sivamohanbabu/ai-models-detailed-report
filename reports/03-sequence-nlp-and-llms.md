@@ -5,7 +5,7 @@ Covers recurrent sequence architectures (`LSTM`) and modern Transformer/LLM ecos
 ---
 
 ## 12. LSTM (Long Short-Term Memory) (Session 32)
-
+paper - https://dl.acm.org/doi/10.1162/neco.1997.9.8.1743
 ### Architecture
 - **Recurrent Gated Memory Cell:** Processes sequences one timestep `t` at a time while maintaining both a **hidden state (`h_t`)** (short-term working memory) and a **cell state (`c_t`)** (long-term highway).
 - **Three Multiplicative Gates:**
@@ -31,7 +31,7 @@ Covers recurrent sequence architectures (`LSTM`) and modern Transformer/LLM ecos
 ---
 
 ## 13. Transformers & Pretrained LLMs (Hugging Face & NVIDIA NIM) (Sessions 24–25, 27, 29, 42)
-
+paper - https://arxiv.org/abs/1706.03762
 ### Architecture
 - **Core Self-Attention Mechanism:** Every token attends to every other token simultaneously via **Scaled Dot-Product Attention**:
   `Attention(Q, K, V) = softmax((Q K^T) / √d_k) V`
